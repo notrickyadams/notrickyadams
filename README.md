@@ -1,7 +1,7 @@
 # hey, i'm Lojan 👋
  
 ```text
-lojan@aastmt ~ $ neofetch
+lojanessamfarouk@gmail.com ~ $ neofetch
  
   ┌─────────────────────────────────────────┐
   │  os        Computer Engineering '28     │
