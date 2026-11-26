@@ -50,22 +50,7 @@ HEALTHCHECK CMD coffee --level=sufficient || brew --more
 CMD ["ship", "--secure", "--automated", "--with-docs"]
 ```
  
----
- 
-### 🔁 how I like to ship
- 
-```mermaid
-flowchart LR
-    A[💡 idea] --> B[🌱 git push]
-    B --> C[🔧 CI build + tests]
-    C --> D[🔐 secrets + security checks]
-    D --> E[☸️ deploy to AKS]
-    E --> F[👀 monitor]
-    F -.->|learn| A
-```
- 
----
- 
+
 ### 📜 SLOs I hold myself to
  
 | Objective | Target |
