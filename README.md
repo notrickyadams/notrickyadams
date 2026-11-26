@@ -1,66 +1,47 @@
-<div align="center">
-
-![header](https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:001a00,100:00ff88&height=300&section=header&text=LOJAN%20ESSAM&fontSize=80&fontColor=00ff88&fontAlignY=55&desc=COMPUTER%20ENGINEER%20%2F%20AI%20RESEARCHER%20%2F%20OPEN%20SOURCE&descSize=14&descAlignY=75&descAlign=50&animation=twinkling&stroke=00ff88&strokeWidth=1)
-
-</div>
-
-<div align="center">
-
-![Typing](https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=16&duration=2000&pause=500&color=00FF88&center=true&vCenter=true&multiline=true&repeat=true&width=500&height=80&lines=_%3E+engineer.exe+running...;_%3E+loading+AI+modules...+%E2%9C%93;_%3E+status%3A+OPEN+TO+OPPORTUNITIES)
-
-</div>
-
+# hey, i'm Lojan 👋
+ 
+```text
+lojan@aastmt ~ $ neofetch
+ 
+  ┌─────────────────────────────────────────┐
+  │  os        Computer Engineering '28     │
+  │  shell     bash, python, a bit of C++   │
+  │  cloud     Azure + Kubernetes           │
+  │  breaks    things in staging, on purpose│
+  │  fixes     them before prod             │
+  │  hobby     teaching robots to drive     │
+  └─────────────────────────────────────────┘
+```
+ 
+I like making systems **reliable**, **automated**, and a little bit **smart**.
+ 
 ---
-
-<div align="center">
-
-[![](https://img.shields.io/badge/-%20PYTHON-%23000000?style=for-the-badge&logo=python&logoColor=00ff88)]()
-[![](https://img.shields.io/badge/-%20C%2B%2B-%23000000?style=for-the-badge&logo=cplusplus&logoColor=00ff88)]()
-[![](https://img.shields.io/badge/-%20JAVASCRIPT-%23000000?style=for-the-badge&logo=javascript&logoColor=00ff88)]()
-[![](https://img.shields.io/badge/-%20DART-%23000000?style=for-the-badge&logo=dart&logoColor=00ff88)]()
-
-[![](https://img.shields.io/badge/-%20TENSORFLOW-%23000000?style=for-the-badge&logo=tensorflow&logoColor=00ff88)]()
-[![](https://img.shields.io/badge/-%20PYTORCH-%23000000?style=for-the-badge&logo=pytorch&logoColor=00ff88)]()
-[![](https://img.shields.io/badge/-%20SKLEARN-%23000000?style=for-the-badge&logo=scikitlearn&logoColor=00ff88)]()
-[![](https://img.shields.io/badge/-%20FLUTTER-%23000000?style=for-the-badge&logo=flutter&logoColor=00ff88)]()
-
-[![](https://img.shields.io/badge/-%20GIT-%23000000?style=for-the-badge&logo=git&logoColor=00ff88)]()
-[![](https://img.shields.io/badge/-%20LINUX-%23000000?style=for-the-badge&logo=linux&logoColor=00ff88)]()
-
-</div>
-
+ 
+### 🔨 currently
+ 
+- 🏎️ leading the **driverless** team at Formula Student, working on how the car knows where it is
+- 🧪 doing research 
+- 🧭 getting mentored by DevSecOps professionals at Deloitte
+### ✨ proud of
+ 
+- 🥇 **1st place, Replit Hackathon 2026**: PharmaMRP, an AI tool that takes the paperwork off clinical pharmacists
+- ☸️ ran an AKS cluster and its CI/CD pipelines as a DevSecOps intern at IBM
+- 🎤 founded the first EASMUN and led 150+ people through it
+### 🧰 stuff i reach for
+ 
+![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-black?style=flat-square&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/-C++-black?style=flat-square&logo=cplusplus&logoColor=white)
+![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat-square&logo=nextdotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/-Flutter-black?style=flat-square&logo=flutter&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-black?style=flat-square&logo=kubernetes&logoColor=white)
+![Azure](https://img.shields.io/badge/-Azure-black?style=flat-square&logo=microsoftazure&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-black?style=flat-square&logo=linux&logoColor=white)
+ 
 ---
-
-<div align="center">
-
-![activity](https://github-readme-activity-graph.vercel.app/graph?username=notrickyadams&bg_color=000000&color=00ff88&line=00ff88&point=00ff88&area=true&area_color=003318&hide_border=true&custom_title=COMMIT%20ACTIVITY&title_color=00ff88&font_color=00ff88)
-
-</div>
-
-<div align="center">
-
-
-
-</div>
-
-<div align="center">
-
-![streak](https://streak-stats.demolab.com?user=notrickyadams&theme=neon-dark&hide_border=true&background=000000&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&sideNums=00FF88&dates=555555&stroke=001a00)
-
-</div>
-
----
-
-<div align="center">
-
-![snake](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
-<div align="center">
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:001a00,100:000000&height=100&section=footer&text=BUILD.%20BREAK.%20LEARN.%20REPEAT.&fontSize=16&fontColor=00ff88&fontAlignY=65&animation=twinkling)
-
-</div>
+ 
+### 📫 say hi
+ 
+[LinkedIn](https://www.linkedin.com/in/lojan-essam-farouk-8a244b207) · [Blog](https://medium.com/@lojanefarouk) · [Email](mailto:lojanessamfarouk@gmail.com)
+ 
