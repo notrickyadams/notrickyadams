@@ -10,6 +10,12 @@
   ✔ package     docker build -t lojan:latest .
   ⏳ deploy      production ETA: Jun 2028
 ```
+
+<p align="center">
+  <a href="https://lojan-s-personal-port.vercel.app/">
+    <img src="https://img.shields.io/badge/-View_my_Portfolio-black?style=for-the-badge&logo=vercel&logoColor=white" alt="View my Portfolio" />
+  </a>
+</p>
  
 ---
  
